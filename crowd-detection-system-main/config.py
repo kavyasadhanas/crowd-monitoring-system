@@ -1,0 +1,12 @@
+MODEL_NAME = "yolov8n.pt"
+
+VIDEO_SOURCE = 0
+
+FRAME_WIDTH = 480
+FRAME_HEIGHT = 360
+
+CONF_THRESHOLD = 0.3
+
+CROWD_THRESHOLD = 3
+
+LOG_FILE = "logs/crowd_log.csv"
